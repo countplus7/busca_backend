@@ -1,0 +1,53 @@
+[
+  {
+    "_id": "1",
+    "name": "Básico",
+    "description": "Ideal para corretores iniciantes",
+    "maxProperties": 5,
+    "price": 29.9,
+    "duration": 30,
+    "features": [
+      "Até 5 imóveis publicados",
+      "Fotos ilimitadas",
+      "Destaque na busca",
+      "Suporte por email"
+    ],
+    "isActive": true,
+    "priority": 1
+  },
+  {
+    "_id": "2",
+    "name": "Profissional",
+    "description": "Para corretores em crescimento",
+    "maxProperties": 20,
+    "price": 79.9,
+    "duration": 30,
+    "features": [
+      "Até 20 imóveis publicados",
+      "Fotos e vídeos ilimitados",
+      "Destaque premium na busca",
+      "Estatísticas de visualização",
+      "Suporte prioritário"
+    ],
+    "isActive": true,
+    "priority": 2
+  },
+  {
+    "_id": "3",
+    "name": "Premium",
+    "description": "Para imobiliárias e corretores estabelecidos",
+    "maxProperties": 100,
+    "price": 199.9,
+    "duration": 30,
+    "features": [
+      "Até 100 imóveis publicados",
+      "Fotos, vídeos e tours virtuais",
+      "Destaque máximo na busca",
+      "Estatísticas completas",
+      "API de integração",
+      "Suporte 24/7"
+    ],
+    "isActive": true,
+    "priority": 3
+  }
+]
